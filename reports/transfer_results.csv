@@ -1,0 +1,3 @@
+source,target,model,protocol,n_engines,rmse,mae,r2,nasa_score
+FD001,FD002,GBR temporal,cross-subset development audit; no target fitting,52,44.69841212586895,38.91299860307539,0.013088621030281966,73024.94918493243
+FD001,FD003,GBR temporal,cross-subset development audit; no target fitting,20,21.116068347336228,15.378779089162688,0.7953100174532153,1133.157853356526

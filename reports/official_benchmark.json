@@ -1,0 +1,80 @@
+[
+  {
+    "dataset": "FD002",
+    "model": "frozen primary GBR",
+    "features": "regime_temporal",
+    "target": "clipped125",
+    "n_engines": 259,
+    "protocol": "new one-pass official benchmark, historically inspected files",
+    "runtime_seconds": 42.00228039600006,
+    "rmse": 14.619944176553274,
+    "mae": 11.117437353071915,
+    "r2": 0.8840736709011977,
+    "nasa_score": 962.4674737688453
+  },
+  {
+    "dataset": "FD002",
+    "model": "frozen primary GBR",
+    "features": "regime_temporal",
+    "target": "uncapped_truth_only",
+    "n_engines": 259,
+    "protocol": "new one-pass official benchmark, historically inspected files",
+    "runtime_seconds": 42.00489976100016,
+    "rmse": 27.269030541120557,
+    "mae": 18.61148488185011,
+    "r2": 0.7428910018968267,
+    "nasa_score": 10047.878903539207
+  },
+  {
+    "dataset": "FD003",
+    "model": "frozen primary GBR",
+    "features": "temporal",
+    "target": "clipped125",
+    "n_engines": 100,
+    "protocol": "new one-pass official benchmark, historically inspected files",
+    "runtime_seconds": 9.969467572000212,
+    "rmse": 13.74260868010242,
+    "mae": 10.141078873114855,
+    "r2": 0.8768830116079387,
+    "nasa_score": 378.8792968708414
+  },
+  {
+    "dataset": "FD003",
+    "model": "frozen primary GBR",
+    "features": "temporal",
+    "target": "uncapped_truth_only",
+    "n_engines": 100,
+    "protocol": "new one-pass official benchmark, historically inspected files",
+    "runtime_seconds": 9.971181834000163,
+    "rmse": 15.403045905149476,
+    "mae": 11.685597936679391,
+    "r2": 0.8615463612016367,
+    "nasa_score": 430.3606945926139
+  },
+  {
+    "dataset": "FD004",
+    "model": "frozen primary GBR",
+    "features": "regime_temporal",
+    "target": "clipped125",
+    "n_engines": 248,
+    "protocol": "new one-pass official benchmark, historically inspected files",
+    "runtime_seconds": 34.608253922000586,
+    "rmse": 17.289298847856724,
+    "mae": 12.370374158977421,
+    "r2": 0.8381924824477159,
+    "nasa_score": 1756.3927158374597
+  },
+  {
+    "dataset": "FD004",
+    "model": "frozen primary GBR",
+    "features": "regime_temporal",
+    "target": "uncapped_truth_only",
+    "n_engines": 248,
+    "protocol": "new one-pass official benchmark, historically inspected files",
+    "runtime_seconds": 34.61134261300049,
+    "rmse": 29.34159905036804,
+    "mae": 21.01480419345887,
+    "r2": 0.7104020839351856,
+    "nasa_score": 7535.8178344198095
+  }
+]
